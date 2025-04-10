@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2025-04-10
+
+- Send on Monday 09:00 in the site timezone
+
 ## 1.0.1 - 2025-04-01
 
 - Validate recipient email addresses on save
