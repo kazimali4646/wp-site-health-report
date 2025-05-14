@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2025-05-14
+
+- Tested with WordPress 6.8
+
 ## 1.0.2 - 2025-04-10
 
 - Send on Monday 09:00 in the site timezone
