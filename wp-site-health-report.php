@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Site Health Report
  * Description:       Emails a weekly report with pending updates, PHP and WordPress versions, disk space, database size and Site Health issues.
- * Version:           1.0.3
+ * Version:           1.0.4
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPSHR_VERSION', '1.0.3' );
+define( 'WPSHR_VERSION', '1.0.4' );
 define( 'WPSHR_HOOK', 'wpshr_send_report' );
 
 require_once __DIR__ . '/includes/collect.php';

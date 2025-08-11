@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 - 2025-08-11
+
+- Handle hosts that disable disk_free_space
+
 ## 1.0.3 - 2025-05-14
 
 - Tested with WordPress 6.8
