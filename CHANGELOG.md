@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2025-08-13
+
+- Add posts published and pending comments to the report
+
 ## 1.0.4 - 2025-08-11
 
 - Handle hosts that disable disk_free_space
