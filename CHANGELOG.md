@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2025-10-10
+
+- Add monthly frequency option
+
 ## 1.0.5 - 2025-08-13
 
 - Add posts published and pending comments to the report
