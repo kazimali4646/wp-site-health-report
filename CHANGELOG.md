@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2025-11-22
+
+- Include Site Health issue counts
+
 ## 1.1.0 - 2025-10-10
 
 - Add monthly frequency option
