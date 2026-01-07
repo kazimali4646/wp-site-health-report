@@ -33,7 +33,7 @@ add_filter( 'wpshr_min_supported_php', fn() => '8.2' );
 ## Requirements
 
 - Requires: WordPress 6.4+, PHP 7.4+
-- Tested up to: WordPress 6.8
+- Tested up to: WordPress 6.9
 
 ## License
 

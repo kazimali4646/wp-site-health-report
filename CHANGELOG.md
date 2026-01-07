@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2026-01-07
+
+- Tested with WordPress 6.9
+
 ## 1.1.1 - 2025-11-22
 
 - Include Site Health issue counts
