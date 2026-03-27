@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 - 2026-03-27
+
+- Add wpshr_min_supported_php filter
+
 ## 1.1.2 - 2026-01-07
 
 - Tested with WordPress 6.9
