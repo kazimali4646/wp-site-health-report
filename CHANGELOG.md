@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2026-08-14
+
+- Show item count in the email subject
+
 ## 1.1.3 - 2026-03-27
 
 - Add wpshr_min_supported_php filter
